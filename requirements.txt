@@ -1,0 +1,29 @@
+# ======================================================================================
+# Requirements for ecg_bert_arrhythmia.ipynb  (tested with Python 3.11)
+# ======================================================================================
+#
+# PyTorch is intentionally NOT pinned in this file, because the correct build depends on
+# your hardware — install it FIRST, from the matching index, then run:
+#     pip install -r requirements.txt
+#
+#   * RTX 5070 Ti (Blackwell / sm_120) — needs a CUDA 12.8+ build:
+#       pip install torch --index-url https://download.pytorch.org/whl/cu128
+#
+#   * CPU only (e.g. for the DEV_MODE smoke-test):
+#       pip install torch --index-url https://download.pytorch.org/whl/cpu
+#
+# The notebook was validated end-to-end (all cells, DEV_MODE) with torch 2.12.1.
+# --------------------------------------------------------------------------------------
+
+# --- scientific / data stack (imported by the notebook) ---
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.0.3
+scikit-learn==1.9.0
+matplotlib==3.11.0
+tqdm==4.68.3
+wfdb==4.3.1
+
+# --- notebook runtime (to open and run the .ipynb) ---
+jupyterlab==4.6.1
+ipykernel==7.3.0
