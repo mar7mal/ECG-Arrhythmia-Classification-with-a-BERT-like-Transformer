@@ -509,3 +509,5 @@ Consequences you can rely on:
 (Devlin et al., 2019) adapted to patched time series, with the patch-embedding scheme familiar from Vision Transformers.
 
 **Tooling** — Created with the assistance of Claude Code
+
+*Author: Marek Malý · maly1972@seznam.cz*
