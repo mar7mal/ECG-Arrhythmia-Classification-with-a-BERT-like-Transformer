@@ -510,4 +510,6 @@ Consequences you can rely on:
 
 **Tooling** — Created with the assistance of Claude Code
 
+---
+
 *Author: Marek Malý · maly1972@seznam.cz*
